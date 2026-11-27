@@ -1,4 +1,5 @@
 import { lazy, Suspense } from 'react';
+import { Analytics } from '@vercel/analytics/next';
 
 import Navigation from './components/Navigation';
 import Hero from './sections/Hero';
@@ -159,6 +160,9 @@ export default function App() {
 
       {/* Retro Floating Command Line Interface Sandbox */}
       <DiagnosticConsole />
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
